@@ -1,2 +1,11 @@
-# my-first-website
-my first website while learning web development 
+# My First Website
+
+I am learning web development for jobs.
+
+## Skills I am learning
+- HTML
+- CSS
+- GitHub
+
+## Goal
+Build websites and get my first tech job.
